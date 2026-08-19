@@ -1,52 +1,100 @@
 {
-  "days" : [
-    { "id": 1, "day": 1},
-    { "id": 2, "day": 2},
-    { "id": 3, "day": 3}
+  "days": [
+    {
+      "id": "1",
+      "day": 1
+    },
+    {
+      "id": "2",
+      "day": 2
+    },
+    {
+      "id": "3",
+      "day": 3
+    },
+    {
+      "day": 4,
+      "id": "IPRL3Y55jg8"
+    }
   ],
   "words": [
     {
-      "id": 1,
+      "id": "1",
       "day": 1,
-      "eng": "book",
-      "kor" : "책",
-      "isDone" : true
+      "eng": "hand",
+      "kor": "손",
+      "isDone": true
     },
     {
-      "id": 2,
+      "id": "2",
       "day": 1,
       "eng": "apple",
-      "kor" : "사과",
-      "isDone" : false
+      "kor": "사과",
+      "isDone": true
     },
     {
-      "id": 3,
-      "day": 2  ,
-      "eng": "car",
-      "kor" : "자동차",
-      "isDone" : false
-    },
-    {
-      "id": 4,
+      "id": "3",
       "day": 2,
-      "eng": "pen",
-      "kor" : "펜",
-      "isDone" : false
+      "eng": "car",
+      "kor": "자동차",
+      "isDone": false
     },
     {
-      "id": 5,
+      "id": "5",
       "day": 3,
       "eng": "school",
-      "kor" : "학교",
-      "isDone" : false
+      "kor": "학교",
+      "isDone": false
     },
     {
-      "id": 6,
+      "id": "6",
       "day": 3,
       "eng": "pencil",
-      "kor" : "연필",
-      "isDone" : false
+      "kor": "연필",
+      "isDone": false
+    },
+    {
+      "day": 1,
+      "eng": "computer",
+      "kor": "컴퓨터",
+      "isDone": false,
+      "id": "Qq7hD1fSp0c"
+    },
+    {
+      "day": 2,
+      "eng": "dog",
+      "kor": "개",
+      "isDone": false,
+      "id": "z6s44zhDpWQ"
+    },
+    {
+      "day": 3,
+      "eng": "cat",
+      "kor": "고양이",
+      "isDone": false,
+      "id": "zCagmViBDkk"
+    },
+    {
+      "day": 1,
+      "eng": "hello",
+      "kor": "안녕",
+      "isDone": false,
+      "id": "oHILZv-ZBL8"
+    },
+    {
+      "day": 2,
+      "eng": "mouse",
+      "kor": "쥐",
+      "isDone": false,
+      "id": "iGibuH19k1M"
+    },
+    {
+      "day": 4,
+      "eng": "monkey",
+      "kor": "원숭이",
+      "isDone": false,
+      "id": "VmZ8tfwiJko"
     }
-    
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
